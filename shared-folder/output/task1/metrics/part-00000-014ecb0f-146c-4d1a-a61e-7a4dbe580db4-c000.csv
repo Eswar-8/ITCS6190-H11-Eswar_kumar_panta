@@ -1,0 +1,3 @@
+model,rmse,r2
+baseline,157.3,0.32
+full,139.6,0.461
